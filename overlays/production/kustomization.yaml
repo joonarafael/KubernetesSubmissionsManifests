@@ -8,28 +8,28 @@ kind: Kustomization
 namespace: production
 
 resources:
-  - ../../base
-  - ingress.yaml
-  - backup-serviceaccount.yaml
-  - backup-cronjob.yaml
+- ../../base
+- ingress.yaml
+- backup-serviceaccount.yaml
+- backup-cronjob.yaml
 
 patches:
-  - path: todo-backend-config.yaml
-  - path: broadcaster-config.yaml
+- path: todo-backend-config.yaml
+- path: broadcaster-config.yaml
 
 images:
-  - name: PROJECT/TODO_APP
-    newName: ghcr.io/joonarafael/todo-app
-    newTag: '4.8'
-  - name: PROJECT/TODO_BACKEND
-    newName: ghcr.io/joonarafael/todo-backend
-    newTag: '4.9'
-  - name: PROJECT/WIKIPEDIA_TODO
-    newName: ghcr.io/joonarafael/wikipedia-todo
-    newTag: '4.8'
-  - name: PROJECT/TODO_BACKUP
-    newName: ghcr.io/joonarafael/todo-backup
-    newTag: '4.8'
-  - name: PROJECT/TODO_BROADCASTER
-    newName: ghcr.io/joonarafael/todo-broadcaster
-    newTag: '4.9'
+- name: PROJECT/TODO_APP
+  newName: ghcr.io/joonarafael/todo-app
+  newTag: "4.10"
+- name: PROJECT/TODO_BACKEND
+  newName: ghcr.io/joonarafael/todo-backend
+  newTag: "4.10"
+- name: PROJECT/TODO_BACKUP
+  newName: ghcr.io/joonarafael/todo-backup
+  newTag: "4.10"
+- name: PROJECT/TODO_BROADCASTER
+  newName: ghcr.io/joonarafael/todo-broadcaster
+  newTag: "4.10"
+- name: PROJECT/WIKIPEDIA_TODO
+  newName: ghcr.io/joonarafael/wikipedia-todo
+  newTag: "4.10"
