@@ -18,13 +18,13 @@ patches:
 images:
 - name: PROJECT/TODO_APP
   newName: ghcr.io/joonarafael/todo-app
-  newTag: 574b9d75251242a54b98d75c2b57f0e6be7455f8
+  newTag: f90c3542e6cd2353d972feb232643106619b5fc6
 - name: PROJECT/TODO_BACKEND
   newName: ghcr.io/joonarafael/todo-backend
-  newTag: 574b9d75251242a54b98d75c2b57f0e6be7455f8
+  newTag: f90c3542e6cd2353d972feb232643106619b5fc6
 - name: PROJECT/TODO_BROADCASTER
   newName: ghcr.io/joonarafael/todo-broadcaster
-  newTag: 574b9d75251242a54b98d75c2b57f0e6be7455f8
+  newTag: f90c3542e6cd2353d972feb232643106619b5fc6
 - name: PROJECT/WIKIPEDIA_TODO
   newName: ghcr.io/joonarafael/wikipedia-todo
-  newTag: 574b9d75251242a54b98d75c2b57f0e6be7455f8
+  newTag: f90c3542e6cd2353d972feb232643106619b5fc6
