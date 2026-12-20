@@ -20,3 +20,15 @@ Postgres secrets stay outside ArgoCD and are applied from the code repository:
 kubectl apply -n staging -f todo_backend/manifests/secret.yaml
 kubectl apply -n production -f todo_backend/manifests/secret.yaml
 ```
+
+## Development
+
+Node 26 is the same baseline as the code repository (`.nvmrc`). Install once, then format YAML and Markdown with oxfmt:
+
+```bash
+npm ci
+npm run fmt
+npm run fmt:check
+```
+
+Pull requests run `fmt:check` in `.github/workflows/ci.yml`.

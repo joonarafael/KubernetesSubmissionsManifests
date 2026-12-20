@@ -1,0 +1,16 @@
+{
+    "name": "kubernetes-submissions-manifests",
+    "private": true,
+    "description": "",
+    "type": "module",
+    "scripts": {
+        "fmt": "oxfmt",
+        "fmt:check": "oxfmt --check"
+    },
+    "devDependencies": {
+        "oxfmt": "^0.78.0"
+    },
+    "engines": {
+        "node": ">=26"
+    }
+}
